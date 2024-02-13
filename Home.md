@@ -9,7 +9,7 @@ This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend
  * Users are able to view all tracks
    * Users are able to view all tracks they upload
    * Users are able to view the details page for an individual track
- * Users are able to upload songs
+ * Users are able to upload tracks
  * Users are able to update their uploaded track
  * Users are able to delete their uploaded track
 
