@@ -1,0 +1,35 @@
+Welcome to the Bootcamp-Beats wiki!
+
+This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend with React, Redux, and CSS for the frontend.
+
+# Feature List
+
+## 1. Tracks
+
+ * Users are able to view all tracks
+   * Users are able to view all tracks they upload
+   * Users are able to view the details page for an individual track
+ * Users are able to upload songs
+ * Users are able to update their uploaded track
+ * Users are able to delete their uploaded track
+
+## 2. Albums
+
+* Users are able to view all albums
+  * Users are able to view all albums they create
+  * Users are able to view the details page for an album
+* Users are able to create albums
+  * Users are able to add/remove tracks for their albums
+  * Users are able to order their tracklist for their album
+* Users are able to delete their albums
+
+## 3. Likes 
+* Users are able to view likes on a track
+* Users are able to like/unlike tracks
+
+## 4. Playlists
+* Users are able to view all of their created playlists
+* Users are able to add/remove tracks for their playlist
+* Users are able to order their tracklist for their playlist
+
+
