@@ -24,6 +24,7 @@ This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend
 * Users are able to delete their albums
 
 ## 3. Playlists
+* Users are able to create playlists
 * Users are able to view all of their created playlists
 * Users are able to add/remove tracks for their playlist
   * Users are able to order their tracklist for their playlist
