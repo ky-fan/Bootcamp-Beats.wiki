@@ -32,37 +32,37 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
             * So that I can test the site's features and functionality without needing to stop and enter credentials.
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent Tracks and Albums.
-So that I can easily log out to keep my information secure.
-Tracks
-Creating Tracks
-As a logged in user, I want to be able to post new Tracks.
-When I'm on the /new-track page:
-I can create and submit a new Track.
-So that I can share my artistic expression with the world
-Viewing Tracks
-As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
-When I'm on the /tracks page:
-I can view the ten most recently posted Tracks.
-So that I can read and interact with the music of the community.
-Updating Tracks
-As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track anywhere that Track appears.
-When I'm on the /tracks or /users/:id/tracks pages:
-I can click "Edit" to make permanent changes to Tracks I have posted.
-So that I can fix any errors I make in my Tracks.
-Deleting Tracks
-As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-When I'm on the /tracks or /users/:id/tracks pages:
-I can click "Delete" to permanently delete a TrackI have posted.
-So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-Albums
-Creating Albums
-As a logged in user, I want to be able to post new Albums.
-When I'm on the /new-album page:
-I can create and submit a new Album.
-So that I can share collections of my tracks with the world
-Viewing Albums
+    * While on any page of the site:
+        * I can log out of my account and be redirected to a page displaying recent Tracks and Albums.
+            * So that I can easily log out to keep my information secure.
+## Tracks
+## Creating Tracks
+* As a logged in user, I want to be able to post new Tracks.
+    * When I'm on the /new-track page:
+        * I can create and submit a new Track.
+            * So that I can share my artistic expression with the world
+## Viewing Tracks
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
+    * When I'm on the /tracks page:
+        * I can view the ten most recently posted Tracks.
+            * So that I can read and interact with the music of the community.
+## Updating Tracks
+* As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track anywhere that Track appears.
+    * When I'm on the /tracks or /users/:id/tracks pages:
+        * I can click "Edit" to make permanent changes to Tracks I have posted.
+            * So that I can fix any errors I make in my Tracks.
+## Deleting Tracks
+* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
+    * When I'm on the /tracks or /users/:id/tracks pages:
+        * I can click "Delete" to permanently delete a TrackI have posted.
+            * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
+## Albums
+## Creating Albums
+* As a logged in user, I want to be able to post new Albums.
+    * When I'm on the /new-album page:
+        * I can create and submit a new Album.
+            * So that I can share collections of my tracks with the world
+## Viewing Albums
 As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
 When I'm on the /albums page:
 I can view the ten most recently posted Albums.
