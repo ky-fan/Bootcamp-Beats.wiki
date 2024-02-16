@@ -52,7 +52,7 @@
 * As a logged in user, I want to be able to post new Albums.
     * When I'm on the /new-album page:
         * I can create and submit a new Album.
-            * So that I can share collections of my tracks with the world
+            * So that I can add tracks and share my music collections with the world
 ## Viewing Albums
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
     * When I'm on the /albums page:
