@@ -29,7 +29,7 @@
 # Tracks
 ## Creating Tracks
 * As a logged in user, I want to be able to post new Tracks.
-    * When I'm on the /new-track page:
+    * When I'm on the /tracks/new page:
         * I can create and submit a new Track.
             * So that I can share my artistic expression with the world.
 ## Viewing Tracks
@@ -37,14 +37,17 @@
     * When I'm on the /tracks page:
         * I can view the ten most recently posted Tracks.
             * So that I can read and interact with the music of the community.
+    * When I'm on the /tracks/:trackId page:
+        * I can view the details of the associated Track
+            * So that I can look into the details of a Track I am interested in.
 ## Updating Tracks
-* As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track anywhere that Track appears.
-    * When I'm on the /tracks or /users/:id/tracks pages:
+* As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track.
+    * When I'm on the /tracks/:trackId page:
         * I can click "Edit" to make permanent changes to Tracks I have posted.
             * So that I can fix any errors I make in my Tracks.
 ## Deleting Tracks
-* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-    * When I'm on the /tracks or /users/:id/tracks pages:
+* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track.
+    * When I'm on the /tracks/:trackId page:
         * I can click "Delete" to permanently delete a TrackI have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
 # Albums
