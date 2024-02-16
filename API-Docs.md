@@ -1,7 +1,9 @@
 # Bootcamp Beats
 
 ## Database Schema Design
+![bootcamp-beats-schema]
 
+[bootcamp-beats-schema]: /images/Bootcamp-Beats.png
 
 ## API Documentation
 
