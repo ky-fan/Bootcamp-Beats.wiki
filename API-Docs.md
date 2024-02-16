@@ -55,7 +55,7 @@ Returns all the tracks uploaded by the current user
 * Require Authentication: True
 * Request
   * Method: GET
-  * URL: /api/tracks/current
+  * URL: /api/tracks/user/:user_id
   * Body: none
 
 * Successful Response
