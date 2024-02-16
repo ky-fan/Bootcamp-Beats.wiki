@@ -82,12 +82,12 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
 * As a logged in user, I want to be able to post new Playlists.
     * When I'm on the /new-playlist page:
         * I can create and submit a new Playlist.
-            * So that I can share collections of my tracks with the world
+            * So that I can collect tracks for a particular activity or occasion
 ## Viewing Playlists
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
-    * When I'm on the /albums page:
-        * I can view the ten most recently posted Albums.
-            * So that I can see the art of the community.
+* As a logged in user, I want to be able to view my created playlists.
+    * When I'm on the /playlists page:
+        * I can view my created Playlists.
+            * So that I can select a playlist for a particular activity or occasion.
 ## Updating Playlists
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
     * When I'm on the /albums or /users/:id/albums pages:
