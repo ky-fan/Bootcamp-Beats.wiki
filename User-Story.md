@@ -87,6 +87,9 @@
     * When I'm on the /playlists page:
         * I can view my created Playlists.
             * So that I can select a playlist for a particular activity or occasion, or decide to change or delete any should I see fit.
+    * When I'm on the /playlists/:playlist_id page:
+        * I can view the details of the specified playlist
+            * So that I can view and edit the specified playlist
 ## Updating Playlists
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
     * When I'm on the /playlists/:playlist_id page:
