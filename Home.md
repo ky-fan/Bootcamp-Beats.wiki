@@ -35,7 +35,7 @@ This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend
 * Users are able to view likes on a track
 * Users are able to like/unlike tracks
 
-## Bonus Features
+# Bonus Features
 ## 1. Daily Mix
 * Users are able to generate a "Daily Mix" playlist of music similar to their liked tracks, albums, and genres.
 ## 2. Waveform
