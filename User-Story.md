@@ -1,12 +1,3 @@
-As a user on BootCamp Beats, I can browse and discover tracks uploaded by all users. I can also upload my own tracks to share my music with the community. I can update or delete my uploaded tracks, ensuring that my collection is always up to date and organized.
-
-In addition to individual tracks, I can create albums. I can add my uploaded tracks to these albums in order to reflect a particular mood or theme, and I can update and delete albums at any time to reflect my artistic style. I can also explore albums created by other users on my home page and like/unlike specific tracks that I enjoy.
-
-Similarly to albums, I can create playlists on BootCamp Beats. I can create multiple playlists and add or remove any track from them as I discover new music or my tastes change. Unlike albums, however, this feature is not visible by other users, allowing me to curate a personalized collection of tracks for different occasions or activities.
-
-Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use of my liked music in order to broaden my musical horizons to tracks I may also enjoy. When I generate a Daily Mix, it is automatically saved as one of my playlists, that I can then further edit or delete as I see fit.
-
-
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the /signup page:
@@ -101,3 +92,4 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
     * When I'm on the /playlists page:
         * I can click "Delete" to permanently delete a Playlist I have posted.
             * So that when I realize I no longer need a playlist, I can remove it from the list.
+
