@@ -26,7 +26,7 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying recent Tracks and Albums.
             * So that I can easily log out to keep my information secure.
-## Tracks
+# Tracks
 ## Creating Tracks
 * As a logged in user, I want to be able to post new Tracks.
     * When I'm on the /new-track page:
@@ -47,7 +47,7 @@
     * When I'm on the /tracks or /users/:id/tracks pages:
         * I can click "Delete" to permanently delete a TrackI have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-## Albums
+# Albums
 ## Creating Albums
 * As a logged in user, I want to be able to post new Albums.
     * When I'm on the /new-album page:
@@ -71,7 +71,7 @@
     * When I'm on the /albums or /users/:id/albums pages:
         * I can click "Delete" to permanently delete an Album I have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-## Playlists
+# Playlists
 ## Creating Playlists
 * As a logged in user, I want to be able to post new Playlists.
     * When I'm on the /new-playlist page:
