@@ -63,38 +63,38 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
         * I can create and submit a new Album.
             * So that I can share collections of my tracks with the world
 ## Viewing Albums
-As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
-When I'm on the /albums page:
-I can view the ten most recently posted Albums.
-So that I can see the art of the community.
-Updating Albums
-As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
-When I'm on the /albums or /users/:id/albums pages:
-I can click "Edit" to make permanent changes to Albums I have posted.
-So that I can fix any errors I make in my Albums or add additional tracks.
-Deleting Albums
-As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-When I'm on the /albums or /users/:id/albums pages:
-I can click "Delete" to permanently delete an Album I have posted.
-So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-Playlists
-Creating Playlists
-As a logged in user, I want to be able to post new Playlists.
-When I'm on the /new-playlist page:
-I can create and submit a new Playlist.
-So that I can share collections of my tracks with the world
-Viewing Playlists
-As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
-When I'm on the /albums page:
-I can view the ten most recently posted Albums.
-So that I can see the art of the community.
-Updating Playlists
-As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
-When I'm on the /albums or /users/:id/albums pages:
-I can click "Edit" to make permanent changes to Albums I have posted.
-So that I can fix any errors I make in my Albums or add additional tracks.
-Deleting Playlists
-As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-When I'm on the /albums or /users/:id/albums pages:
-I can click "Delete" to permanently delete an Album I have posted.
-So that when I realize I would like a different artistic persona online, I can more easily reflect that.
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
+    * When I'm on the /albums page:
+        * I can view the ten most recently posted Albums.
+            * So that I can see the art of the community.
+## Updating Albums
+* As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
+    * When I'm on the /albums or /users/:id/albums pages:
+        * I can click "Edit" to make permanent changes to Albums I have posted.
+            * So that I can fix any errors I make in my Albums or add additional tracks.
+## Deleting Albums
+* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
+    * When I'm on the /albums or /users/:id/albums pages:
+        * I can click "Delete" to permanently delete an Album I have posted.
+            * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
+## Playlists
+## Creating Playlists
+* As a logged in user, I want to be able to post new Playlists.
+    * When I'm on the /new-playlist page:
+        * I can create and submit a new Playlist.
+            * So that I can share collections of my tracks with the world
+## Viewing Playlists
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
+    * When I'm on the /albums page:
+        * I can view the ten most recently posted Albums.
+            * So that I can see the art of the community.
+## Updating Playlists
+* As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
+    * When I'm on the /albums or /users/:id/albums pages:
+        * I can click "Edit" to make permanent changes to Albums I have posted.
+            * So that I can fix any errors I make in my Albums or add additional tracks.
+## Deleting Playlists
+* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
+    * When I'm on the /albums or /users/:id/albums pages:
+        * I can click "Delete" to permanently delete an Album I have posted.
+            * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
