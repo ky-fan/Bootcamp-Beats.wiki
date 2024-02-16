@@ -40,7 +40,7 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
 * As a logged in user, I want to be able to post new Tracks.
     * When I'm on the /new-track page:
         * I can create and submit a new Track.
-            * So that I can share my artistic expression with the world
+            * So that I can share my artistic expression with the world.
 ## Viewing Tracks
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
     * When I'm on the /tracks page:
@@ -67,6 +67,9 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
     * When I'm on the /albums page:
         * I can view the ten most recently posted Albums.
             * So that I can see the art of the community.
+    * When I'm on the /users/:id/albums page:
+        * I can view a list of my posted Albums.
+            * So that I can see my albums in one place.
 ## Updating Albums
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
     * When I'm on the /albums or /users/:id/albums pages:
@@ -87,14 +90,14 @@ Beyond this, BootCamp Beats can generate rudimentary Daily Mixes that make use o
 * As a logged in user, I want to be able to view my created playlists.
     * When I'm on the /playlists page:
         * I can view my created Playlists.
-            * So that I can select a playlist for a particular activity or occasion.
+            * So that I can select a playlist for a particular activity or occasion, or decide to change or delete any should I see fit.
 ## Updating Playlists
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
-    * When I'm on the /albums or /users/:id/albums pages:
-        * I can click "Edit" to make permanent changes to Albums I have posted.
-            * So that I can fix any errors I make in my Albums or add additional tracks.
+    * When I'm on the /playlists page:
+        * I can click "Edit" to make permanent changes to Playlists I have posted.
+            * So that I can fix any errors I make in my Playlists or add/remove/reorder tracks.
 ## Deleting Playlists
-* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-    * When I'm on the /albums or /users/:id/albums pages:
-        * I can click "Delete" to permanently delete an Album I have posted.
-            * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
+* As a logged in user, I want to be able to delete my Playlists by clicking a Delete button associated with the Playlist.
+    * When I'm on the /playlists page:
+        * I can click "Delete" to permanently delete a Playlist I have posted.
+            * So that when I realize I no longer need a playlist, I can remove it from the list.
