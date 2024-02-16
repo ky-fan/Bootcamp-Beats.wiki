@@ -37,47 +37,49 @@
     * When I'm on the /tracks page:
         * I can view the ten most recently posted Tracks.
             * So that I can read and interact with the music of the community.
-    * When I'm on the /tracks/:trackId page:
+    * When I'm on the /tracks/:track_id page:
         * I can view the details of the associated Track
             * So that I can look into the details of a Track I am interested in.
+    * When I'm on the /tracks/user/:user_id page:
+        * I can view the ten most recently posted Tracks by the specified user.
 ## Updating Tracks
 * As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track.
-    * When I'm on the /tracks/:trackId page:
+    * When I'm on the /tracks/:track_id page:
         * I can click "Edit" to make permanent changes to Tracks I have posted.
             * So that I can fix any errors I make in my Tracks.
 ## Deleting Tracks
 * As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track.
-    * When I'm on the /tracks/:trackId page:
-        * I can click "Delete" to permanently delete a TrackI have posted.
+    * When I'm on the /tracks/:track_id page:
+        * I can click "Delete" to permanently delete a Track I have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
 # Albums
 ## Creating Albums
 * As a logged in user, I want to be able to post new Albums.
-    * When I'm on the /new-album page:
+    * When I'm on the /album/new page:
         * I can create and submit a new Album.
-            * So that I can add tracks and share my music collections with the world
+            * So that I can add tracks and share my music collections with the world.
 ## Viewing Albums
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
+* As a logged in or logged out user, I want to be able to view a selection of the most recent Albums.
     * When I'm on the /albums page:
         * I can view the ten most recently posted Albums.
             * So that I can see the art of the community.
-    * When I'm on the /users/:id/albums page:
-        * I can view a list of my posted Albums.
-            * So that I can see my albums in one place.
+    * When I'm on the /albums/users/:user_id page:
+        * I can view a list of the specified user's ten most recently posted Albums.
+            * So that I can see the specified user's albums in one place.
 ## Updating Albums
-* As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
-    * When I'm on the /albums or /users/:id/albums pages:
+* As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album on the Album's details page.
+    * When I'm on the /albums/:album_id page:
         * I can click "Edit" to make permanent changes to Albums I have posted.
             * So that I can fix any errors I make in my Albums or add additional tracks.
 ## Deleting Albums
-* As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track anywhere that Track appears.
-    * When I'm on the /albums or /users/:id/albums pages:
+* As a logged in user, I want to be able to delete my Albums by clicking a Delete button associated with the Album on that Album's details page.
+    * When I'm on the /albums/:album_id page:
         * I can click "Delete" to permanently delete an Album I have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
 # Playlists
 ## Creating Playlists
 * As a logged in user, I want to be able to post new Playlists.
-    * When I'm on the /new-playlist page:
+    * When I'm on the playlists/new page:
         * I can create and submit a new Playlist.
             * So that I can collect tracks for a particular activity or occasion
 ## Viewing Playlists
@@ -87,12 +89,12 @@
             * So that I can select a playlist for a particular activity or occasion, or decide to change or delete any should I see fit.
 ## Updating Playlists
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album anywhere that Album appears.
-    * When I'm on the /playlists page:
+    * When I'm on the /playlists/:playlist_id page:
         * I can click "Edit" to make permanent changes to Playlists I have posted.
             * So that I can fix any errors I make in my Playlists or add/remove/reorder tracks.
 ## Deleting Playlists
 * As a logged in user, I want to be able to delete my Playlists by clicking a Delete button associated with the Playlist.
-    * When I'm on the /playlists page:
+    * When I'm on the /playlists/:playlist_id page:
         * I can click "Delete" to permanently delete a Playlist I have posted.
             * So that when I realize I no longer need a playlist, I can remove it from the list.
 
