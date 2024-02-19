@@ -48,9 +48,9 @@ Returns all the tracks.
     }
     ```
 
-### Get all Tracks uploaded by the Current User
+### Get all Tracks uploaded by User Id
 
-Returns all the tracks uploaded by the current user
+Returns all the tracks uploaded by the specified user
 
 * Require Authentication: True
 * Request
