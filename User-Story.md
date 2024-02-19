@@ -76,7 +76,7 @@
     * When I'm on the /albums/:album_id page:
         * I can click "Delete" to permanently delete an Album I have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-# Playlists
+# Playlists (All playlist functionality is for future development)
 ## Creating Playlists
 * As a logged in user, I want to be able to post new Playlists.
     * When I'm on the playlists/new page:
