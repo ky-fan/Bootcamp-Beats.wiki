@@ -33,16 +33,16 @@ Returns all the tracks.
         "tracks": [
             {
                 "id": 1,
-                "artist_id": 1,
-                "album_id": 1,
+                "artistId": 1,
+                "albumId": 1,
                 "title": "Dragon Night",
-                "artist_name": "Sekai no Owari",
+                "artistName": "Sekai no Owari",
                 "duration": 230,
-                "album_title": "Tree",
-                "total_likes": 20000,
+                "albumTitle": "Tree",
+                "trackLikes": 20000,
                 "liked": true,
                 "url": "song url",
-                "preview_image_url": "preview image url"
+                "previewImageUrl": "preview image url"
             }
         ]
     }
@@ -69,17 +69,17 @@ Returns all the tracks uploaded by the specified user
         "tracks": [
             {
                 "id": 1,
-                "artist_id": 1,
-                "album_id": 1,
-                "track_num": 1,
+                "artistId": 1,
+                "albumId": 1,
+                "trackNum": 1,
                 "title": "Dragon Night",
-                "artist_name": "Sekai no Owari",
+                "artistName": "Sekai no Owari",
                 "duration": 230,
-                "album_title": "Tree",
-                "total_likes": 20000,
+                "albumTitle": "Tree",
+                "trackLikes": 20000,
                 "liked": true,
                 "url": "song url",
-                "preview_image_url": "preview image url"
+                "previewImageUrl": "preview image url"
             }
         ]
     }
@@ -104,18 +104,18 @@ Returns the details of a track specified by its id.
     ```json
     {
         "id": 1,
-        "artist_id": 1,
-        "album_id": 1,
-        "track_num": 1,
+        "artistId": 1,
+        "albumId": 1,
+        "trackNum": 1,
         "title": "Dragon Night",
-        "artist_name": "Sekai no Owari",
+        "artistName": "Sekai no Owari",
         "duration": 230,
         "genre": "Pop",
-        "total_likes": 20000,
+        "trackLikes": 20000,
         "liked": true,
         "url": "song url",
-        "preview_image_url": "preview image url",
-        "num_playlists": 3
+        "previewImageUrl": "preview image url",
+        "num_playlists": 3 //to implement later
     }
 
     ```
@@ -135,8 +135,8 @@ Creates and returns a new track.
       "title": "Sweet Child o' Mine",
       "genre": "Rock",
       "url": "song url",
-      "preview_image_url": "preview image url",
-      "album_id": 1
+      "previewImageUrl": "preview image url",
+      "albumId": 1
     }
     ```
 
@@ -149,15 +149,15 @@ Creates and returns a new track.
     ```json
     {
         "id": 1,
-        "artist_id": 1,
+        "artistId": 1,
         "title": "Sweet Child o' Mine",
-        "artist_name": "Guns n' Roses",
+        "artistName": "Guns n' Roses",
         "duration": 356,
         "genre": "Rock",
         "url": "song url",
-        "preview_image_url": "preview image url",
-        "album_id": 1,
-        "track_num": 1
+        "previewImageUrl": "preview image url",
+        "albumId": 1,
+        "trackNum": 1
     }
 
     ```
@@ -175,7 +175,7 @@ Creates and returns a new track.
         "title": "Title must be 50 characters or less",
         "genre": "Genre must be 20 characters or less",
         "url": "Url must be a valid url",
-        "preview_image_url": "Preview Image Url must be a valid url"
+        "previewImageUrl": "Preview Image Url must be a valid url"
       }
     }
     ```
@@ -198,8 +198,8 @@ Updates and returns an existing track.
       "title": "Sweet Child o' Mine",
       "genre": "Rock",
       "url": "song url",
-      "preview_image_url": "preview image url",
-      "album_id": 1
+      "previewImageUrl": "preview image url",
+      "albumId": 1
     }
     ```
 
@@ -212,15 +212,15 @@ Updates and returns an existing track.
     ```json
     {
         "id": 1,
-        "artist_id": 1,
+        "artistId": 1,
         "title": "Sweet Child o' Mine",
-        "artist_name": "Guns n' Roses",
+        "artistName": "Guns n' Roses",
         "duration": 356,
         "genre": "Rock",
         "url": "song url",
-        "preview_image_url": "preview image url",
-        "album_id": 1,
-        "track_num": 1
+        "previewImageUrl": "preview image url",
+        "albumId": 1,
+        "trackNum": 1
     }
     ```
 
@@ -237,7 +237,7 @@ Updates and returns an existing track.
         "title": "Title must be 50 characters or less",
         "genre": "Genre must be 20 characters or less",
         "url": "Url must be a valid url",
-        "preview_image_url": "Preview Image Url must be a valid url"
+        "previewImageUrl": "Preview Image Url must be a valid url"
       }
     }
     ```
@@ -311,11 +311,11 @@ Returns all the albums.
         "Albums": [
             {
                 "id": 1,
-                "artist_id": 1,
+                "artistId": 1,
                 "title": "Tree",
-                "release_date": "2021-11-19",
+                "releaseDate": "2021-11-19",
                 "genre": "Pop",
-                "album_cover_url": "album cover url",
+                "albumCoverUrl": "album cover url",
                 "single": false
             }
         ]
@@ -343,11 +343,11 @@ Returns all the albums uploaded by the specified user
         "Albums": [
             {
                 "id": 1,
-                "artist_id": 1,
+                "artistId": 1,
                 "title": "Tree",
-                "release_date": "2021-11-19",
+                "releaseDate": "2021-11-19",
                 "genre": "Pop",
-                "album_cover_url": "album cover url",
+                "albumCoverUrl": "album cover url",
                 "single": false
             }
         ]
@@ -373,13 +373,13 @@ Returns the details of an album specified by its id.
     ```json
     {
       "id": 1,
-      "artist_id": 1,
+      "artistId": 1,
       "title": "Tree",
-      "release_date": "2021-11-19",
+      "releaseDate": "2021-11-19",
       "genre": "Pop",
-      "album_cover_url": "album cover url",
+      "albumCoverUrl": "album cover url",
       "single": false,
-      "num_tracks": 6,
+      "numTracks": 6,
       "duration": 1500
     }
 
@@ -398,9 +398,9 @@ Creates and returns a new album.
    ```json
     {
       "title": "Tree",
-      "release_date": "2021-11-19",
+      "releaseDate": "2021-11-19",
       "genre": "Pop",
-      "album_cover_url": "album cover url",
+      "albumCoverUrl": "album cover url",
       "single": false
     }
     ```
@@ -414,11 +414,11 @@ Creates and returns a new album.
     ```json
     {
       "id": 1,
-      "artist_id": 1,
+      "artistId": 1,
       "title": "Tree",
-      "release_date": "2021-11-19",
+      "releaseDate": "2021-11-19",
       "genre": "Pop",
-      "album_cover_url": "album cover url",
+      "albumCoverUrl": "album cover url",
       "single": false
     }
 
@@ -436,8 +436,8 @@ Creates and returns a new album.
       "errors": {
         "title": "Title must be 50 characters or less",
         "genre": "Genre must be 20 characters or less",
-        "preview_image_url": "Preview Image Url must be a valid url",
-        "release_date": "Release Date cannot be in the future"
+        "previewImageUrl": "Preview Image Url must be a valid url",
+        "releaseDate": "Release Date cannot be in the future"
       }
     }
     ```
@@ -458,21 +458,21 @@ Updates and returns an existing album.
     ```json
     {
       "title": "Tree",
-      "release_date": "2021-11-19",
+      "releaseDate": "2021-11-19",
       "genre": "Pop",
-      "album_cover_url": "album cover url",
+      "albumCoverUrl": "album cover url",
       "single": false,
       "tracks": [
         {
           "id": 1,
-          "artist_id": 1,
-          "album_id": 1,
-          "album_title": "Tree",
+          "artistId": 1,
+          "albumId": 1,
+          "albumTitle": "Tree",
           "title": "Dragon Night",
-          "artist_name": "Sekai no Owari",
+          "artistName": "Sekai no Owari",
           "duration": 230,
           "url": "song url",
-          "preview_image_url": "preview image url"
+          "previewImageUrl": "preview image url"
         }
       ]
     }
@@ -487,23 +487,23 @@ Updates and returns an existing album.
     ```json
     {
       "id": 1,
-      "artist_id": 1,
+      "artistId": 1,
       "title": "Tree",
-      "release_date": "2021-11-19",
+      "releaseDate": "2021-11-19",
       "genre": "Pop",
-      "album_cover_url": "album cover url",
+      "albumCoverUrl": "album cover url",
       "single": false,
       "tracks": [
         {
           "id": 1,
-          "artist_id": 1,
-          "album_id": 1,
-          "album_title": "Tree",
+          "artistId": 1,
+          "albumId": 1,
+          "albumTitle": "Tree",
           "title": "Dragon Night",
-          "artist_name": "Sekai no Owari",
+          "artistName": "Sekai no Owari",
           "duration": 230,
           "url": "song url",
-          "preview_image_url": "preview image url"
+          "previewImageUrl": "preview image url"
         }
       ]
     }
@@ -521,8 +521,8 @@ Updates and returns an existing album.
       "errors": {
         "title": "Title must be 50 characters or less",
         "genre": "Genre must be 20 characters or less",
-        "preview_image_url": "Preview Image Url must be a valid url",
-        "release_date": "Release Date cannot be in the future"
+        "previewImageUrl": "Preview Image Url must be a valid url",
+        "releaseDate": "Release Date cannot be in the future"
       }
     }
     ```
@@ -596,7 +596,7 @@ Returns all the playlists created by the current user
         "Playlists": [
             {
                 "name": "Awesome Mix",
-                "preview_image": "preview image url"
+                "previewImage": "preview image url"
             }
         ]
     }
@@ -625,14 +625,14 @@ Returns the details of a playlist specified by its id.
       "tracks": [
         {
             "id": 1,
-            "artist_id": 1,
-            "album_id": 1,
-            "album_title": "Tree",
+            "artistId": 1,
+            "albumId": 1,
+            "albumTitle": "Tree",
             "title": "Dragon Night",
-            "artist_name": "Sekai no Owari",
+            "artistName": "Sekai no Owari",
             "duration": 230,
             "url": "song url",
-            "preview_image_url": "preview image url"
+            "previewImageUrl": "preview image url"
         }
       ],
       "createdAt": "2021-11-19 20:39:36",
@@ -666,7 +666,7 @@ Creates and returns a new playlist.
     ```json
     {
       "name": "Awesome Mix",
-      "preview_image": "preview image url"
+      "previewImage": "preview image url"
     }
 
     ```
@@ -706,14 +706,14 @@ Updates and returns an existing playlist.
       "tracks": [
         {
           "id": 1,
-          "artist_id": 1,
-          "album_id": 1,
-          "album_title": "Tree",
+          "artistId": 1,
+          "albumId": 1,
+          "albumTitle": "Tree",
           "title": "Dragon Night",
-          "artist_name": "Sekai no Owari",
+          "artistName": "Sekai no Owari",
           "duration": 230,
           "url": "song url",
-          "preview_image_url": "preview image url"
+          "previewImageUrl": "preview image url"
         }
       ]
     }
@@ -731,14 +731,14 @@ Updates and returns an existing playlist.
       "tracks": [
         {
           "id": 1,
-          "artist_id": 1,
-          "album_id": 1,
-          "album_title": "Tree",
+          "artistId": 1,
+          "albumId": 1,
+          "albumTitle": "Tree",
           "title": "Dragon Night",
-          "artist_name": "Sekai no Owari",
+          "artistName": "Sekai no Owari",
           "duration": 230,
           "url": "song url",
-          "preview_image_url": "preview image url"
+          "previewImageUrl": "preview image url"
         }
       ]
     }
@@ -801,7 +801,7 @@ Deletes an existing playlist.
 
     ```json
     {
-      "message": "Pllaylist couldn't be found"
+      "message": "Playlist couldn't be found"
     }
     ```
 
@@ -818,7 +818,7 @@ Returns the number of likes by track id
   * Body:
     ```json
     {
-      "track_id": 1
+      "trackId": 1
     }
     ```
 
@@ -830,7 +830,7 @@ Returns the number of likes by track id
 
   ```json
   {
-    "track_id": 1,
+    "trackId": 1,
     "likes": 5
   }
   ```
@@ -846,8 +846,8 @@ Likes a track by its id
   * Body:
     ```json
     {
-      "user_id": 1,
-      "track_id": 1
+      "userId": 1,
+      "trackId": 1
     }
     ```
 
@@ -874,8 +874,8 @@ Unlikes a track by its id
   * Body:
     ```json
     {
-      "user_id": 1,
-      "track_id": 1
+      "userId": 1,
+      "trackId": 1
     }
     ```
 
