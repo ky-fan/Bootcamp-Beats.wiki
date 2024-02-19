@@ -322,9 +322,9 @@ Returns all the albums.
     }
     ```
 
-### Get all Albums uploaded by the Current User
+### Get all Albums uploaded by User Id
 
-Returns all the albums uploaded by the current user
+Returns all the albums uploaded by the specified user
 
 * Require Authentication: True
 * Request
