@@ -25,7 +25,7 @@ This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend
 
 
 
-## 4. Likes 
+## 3. Likes 
 * Users are able to view likes on a track
 * Users are able to like/unlike tracks
 
