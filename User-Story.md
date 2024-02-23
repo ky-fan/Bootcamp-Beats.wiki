@@ -81,10 +81,12 @@
 * As a user, I want to be able to see the number of like a track has.
     * When I'm on the /tracks or /tracks/:trackId page:
         * I can see the number of likes on a track's card.
+            * So that I know which tracks are popular.
 ## Liking/Unliking
 * As a logged in user, I want to be able to like and unlike tracks.
     * When I'm on the /tracks or /tracks/:trackId page:
         * I can see my current like status of a track, as well as toggle it by clicking on the status.
+            * So that I can keep track of which tracks I've enjoyed.
 
 # Playlists (All playlist functionality is for future development)
 ## Creating Playlists
