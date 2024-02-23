@@ -24,7 +24,7 @@
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site:
-        * I can log out of my account and be redirected to a page displaying recent Tracks and Albums.
+        * I can log out of my account and be redirected to a page displaying Tracks.
             * So that I can easily log out to keep my information secure.
 # Tracks
 ## Creating Tracks
@@ -33,7 +33,7 @@
         * I can create and submit a new Track.
             * So that I can share my artistic expression with the world.
 ## Viewing Tracks
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
+* As a logged in or logged out user, I want to be able to view a selection of Tracks.
     * When I'm on the /tracks page:
         * I can view all of the posted Tracks.
             * So that I can read and interact with the music of the community.
@@ -59,7 +59,7 @@
         * I can create and submit a new Album.
             * So that I can add tracks and share my music collections with the world.
 ## Viewing Albums
-* As a logged in or logged out user, I want to be able to view a selection of the most recent Albums.
+* As a logged in or logged out user, I want to be able to view a selection of Albums.
     * When I'm on the /albums page:
         * I can view the posted Albums.
             * So that I can see the art of the community.
