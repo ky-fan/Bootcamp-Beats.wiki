@@ -9,19 +9,19 @@ This is a Spotify clone utilizing Flask, SQLAlchemy, and Alembic for the backend
  * Users are able to view all tracks
    * Users are able to view all tracks uploaded by a specific user
    * Users are able to view the details page for an individual track
- * Users are able to upload tracks
- * Users are able to update their uploaded track
- * Users are able to delete their uploaded track
+ * Logged in users are able to upload tracks
+ * Logged in users are able to update their uploaded track
+ * Logged in users are able to delete their uploaded track
 
 ## 2. Albums
 
 * Users are able to view all albums
   * Users are able to view all albums uploaded by a specific user
   * Users are able to view the details page for an album
-* Users are able to create albums
-* Users are able to add/remove tracks for their albums
+* Logged in users are able to create albums
+* Logged in Users are able to add/remove tracks for their albums
   * Users are able to order their tracklist for their album
-* Users are able to delete their albums
+* Logged in users are able to delete their albums
 
 
 
