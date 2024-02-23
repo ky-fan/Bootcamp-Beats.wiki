@@ -76,10 +76,12 @@
     * When I'm on the /albums/:album_id page:
         * I can click "Delete" to permanently delete an Album I have posted.
             * So that when I realize I would like a different artistic persona online, I can more easily reflect that.
-#Likes
+# Likes
+## Viewing Likes
 * As a user, I want to be able to see the number of like a track has.
     * When I'm on the /tracks or /tracks/:trackId page:
-        * I can see the number of likes on a track's card
+        * I can see the number of likes on a track's card.
+## Liking/Unliking
 * As a logged in user, I want to be able to like and unlike tracks.
     * When I'm on the /tracks or /tracks/:trackId page:
         * I can see my current like status of a track, as well as toggle it by clicking on the status.
