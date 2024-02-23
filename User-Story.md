@@ -35,13 +35,13 @@
 ## Viewing Tracks
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Tracks.
     * When I'm on the /tracks page:
-        * I can view the ten most recently posted Tracks.
+        * I can view all of the posted Tracks.
             * So that I can read and interact with the music of the community.
     * When I'm on the /tracks/:track_id page:
         * I can view the details of the associated Track
             * So that I can look into the details of a Track I am interested in.
     * When I'm on the /tracks/user/:user_id page:
-        * I can view the ten most recently posted Tracks by the specified user.
+        * I can view the posted Tracks by the specified user.
 ## Updating Tracks
 * As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track.
     * When I'm on the /tracks/:track_id page:
@@ -61,10 +61,10 @@
 ## Viewing Albums
 * As a logged in or logged out user, I want to be able to view a selection of the most recent Albums.
     * When I'm on the /albums page:
-        * I can view the ten most recently posted Albums.
+        * I can view the posted Albums.
             * So that I can see the art of the community.
     * When I'm on the /albums/users/:user_id page:
-        * I can view a list of the specified user's ten most recently posted Albums.
+        * I can view a list of the specified user's posted Albums.
             * So that I can see the specified user's albums in one place.
 ## Updating Albums
 * As a logged in user, I want to be able to edit my Albums by clicking an Edit button associated with the Album on the Album's details page.
