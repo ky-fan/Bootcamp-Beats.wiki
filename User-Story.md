@@ -43,9 +43,9 @@
     * When I'm on the /tracks/user/:user_id page:
         * I can view the posted Tracks by the specified user.
 ## Updating Tracks
-* As a logged in user, I want to be able to edit my Tracks by clicking an Edit button associated with the Track.
+* As a logged in user, I want to be able to edit my Tracks by clicking an Update button associated with the Track.
     * When I'm on the /tracks/:track_id page:
-        * I can click "Edit" to make permanent changes to Tracks I have posted.
+        * I can click "Update" to make permanent changes to Tracks I have posted.
             * So that I can fix any errors I make in my Tracks.
 ## Deleting Tracks
 * As a logged in user, I want to be able to delete my Tracks by clicking a Delete button associated with the Track.
