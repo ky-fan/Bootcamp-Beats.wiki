@@ -3,7 +3,7 @@
 ## Database Schema Design
 ![bootcamp-beats-schema]
 
-[bootcamp-beats-schema]: ./images/Bootcamp-Beats.png
+![Bootcamp-Beats](https://github.com/Kyfan01/Bootcamp-Beats/assets/130401689/a776fe8e-946d-4d13-a7f3-03ce2caf6570)
 
 ## API Documentation
 
