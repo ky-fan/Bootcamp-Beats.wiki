@@ -26,6 +26,15 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying Tracks.
             * So that I can easily log out to keep my information secure.
+
+# Music Player
+## Playing Music
+* As a registered and unauthorized user I want to be able to play any music track
+    * While on any page of the site:
+        * If there is a track displayed, I want to be able to play that track
+        * I can control what part of the track to play, whether the track is playing or not, the volume, whether or not the track loops.
+            * Music will continue to play without user input so long as I do not log in/out
+
 # Tracks
 ## Creating Tracks
 * As a logged in user, I want to be able to post new Tracks.
