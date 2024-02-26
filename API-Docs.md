@@ -1,7 +1,6 @@
 # Bootcamp Beats
 
 ## Database Schema Design
-![bootcamp-beats-schema]
 
 ![Bootcamp-Beats](https://github.com/Kyfan01/Bootcamp-Beats/assets/130401689/a776fe8e-946d-4d13-a7f3-03ce2caf6570)
 
